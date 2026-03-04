@@ -68,7 +68,7 @@ HTML5 • CSS3 • JavaScript (ES6) • ScrollReveal.js
 
 <div align="center">
 
-Designed and Developed with 🧠 by **Muhammad Tanveer Abbas** 🌟
+Designed and Developed with 🧠 by **Pallabi Dey** 🌟
 
 </div>
 
